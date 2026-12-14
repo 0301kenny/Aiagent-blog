@@ -1,0 +1,39 @@
+# 網站基本設定：改成你自己的資料
+title: 我的技術筆記
+description: 關於 AI 工程、軟體架構與正式環境的文章與譯文。
+author: 你的名字
+lang: zh-Hant
+timezone: Asia/Taipei
+
+# 部署網址
+# 若 repo 名稱是 blog，網址就是 https://<帳號>.github.io/blog，baseurl 填 "/blog"
+# 若使用自訂網域或 <帳號>.github.io 這個 repo，baseurl 留空 ""
+url: "https://your-username.github.io"
+baseurl: "/blog"
+
+permalink: /posts/:title/
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# 導覽列連結（可自行增減）
+nav:
+  - title: 文章
+    url: /
+  - title: 標籤
+    url: /tags/
+  - title: 關於
+    url: /about/
+
+# 作品集網站連結（會顯示在頁尾）
+portfolio_url: "https://your-username.github.io"
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock

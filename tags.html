@@ -1,0 +1,15 @@
+---
+layout: default
+title: 標籤
+permalink: /tags/
+---
+<section class="intro"><div class="w"><h1>標籤</h1><p>依主題瀏覽所有文章。</p></div></section>
+<section class="w txt taglist">
+  {% assign tags = site.tags | sort %}
+  {% for t in tags %}
+  <h2 id="{{ t[0] | slugify }}">#{{ t[0] }} <small>{{ t[1].size }}</small></h2>
+  <ul>
+    {% for post in t[1] %}<li><a href="{{ post.url | relative_url }}">{{ post.title }}</a> <time>{{ post.date | date: '%Y-%m-%d' }}</time></li>{% endfor %}
+  </ul>
+  {% endfor %}
+</section>

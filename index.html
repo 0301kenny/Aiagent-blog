@@ -1,0 +1,20 @@
+---
+layout: default
+title: 文章
+---
+<section class="intro">
+  <div class="w">
+    <h1>{{ site.title }}</h1>
+    <p>{{ site.description }}</p>
+  </div>
+</section>
+<section class="w list">
+  {% for post in site.posts %}
+  <a class="card" href="{{ post.url | relative_url }}">
+    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%Y-%m-%d' }}</time>
+    <h2>{{ post.title }}</h2>
+    <p>{{ post.description | default: post.excerpt | strip_html | truncate: 120 }}</p>
+    <span class="tags">{% if post.translation %}<b>譯文</b>{% endif %}{% for t in post.tags %}<i>#{{ t }}</i>{% endfor %}</span>
+  </a>
+  {% endfor %}
+</section>

@@ -1,0 +1,8 @@
+<header class="site">
+  <div class="w bar">
+    <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <nav>
+      {% for n in site.nav %}<a href="{{ n.url | relative_url }}"{% if page.url == n.url %} aria-current="page"{% endif %}>{{ n.title }}</a>{% endfor %}
+    </nav>
+  </div>
+</header>
