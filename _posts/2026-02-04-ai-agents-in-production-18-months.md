@@ -10,6 +10,14 @@ original_author: abemon
 original_platform: abemon.es
 ---
 
+<figure class="video">
+  <video controls preload="metadata" playsinline poster="{{ '/assets/video/ai-agents-18-months-poster.jpg' | relative_url }}">
+    <source src="{{ '/assets/video/ai-agents-18-months-explainer.mp4' | relative_url }}" type="video/mp4">
+    你的瀏覽器不支援影片播放，可以<a href="{{ '/assets/video/ai-agents-18-months-explainer.mp4' | relative_url }}">直接下載影片</a>。
+  </video>
+  <figcaption>動畫解說：用 4 分半鐘看懂本文重點（繁體中文配音與字幕，適合非工程背景的讀者）。配音為語音合成。</figcaption>
+</figure>
+
 ## 從展示到正式環境之間的落差
 
 一個在展示（demo）中能運作的 AI agent，和一個在正式環境（production）中能運作的 AI agent 之間，存在著一道早有充分記載的落差。展示用的 agent 只需處理理想路徑（happy path）、處理乾淨的輸入，並讓利害關係人印象深刻。正式環境中的 agent 則必須處理格式錯誤的資料、API 逾時、語意模糊的指示，以及真實世界中各式各樣的混亂。在物流、財務與營運等工作流程中部署 [AI agent](https://abemon.es/en/services/ai-ml/) 長達 18 個月之後，我們累積了一套得來不易的教訓：什麼行得通、什麼會出問題，以及什麼才是真正重要的。
