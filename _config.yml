@@ -9,7 +9,7 @@ timezone: Asia/Taipei
 # 若 repo 名稱是 blog，網址就是 https://<帳號>.github.io/blog，baseurl 填 "/blog"
 # 若使用自訂網域或 <帳號>.github.io 這個 repo，baseurl 留空 ""
 url: "https://0301kenny.github.io"
-baseurl: "/blog"
+baseurl: "/Aiagent-blog"
 
 permalink: /posts/:title/
 markdown: kramdown

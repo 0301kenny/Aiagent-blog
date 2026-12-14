@@ -4,11 +4,11 @@
 
 ## 第一次設定
 
-1. 在 GitHub 建立一個新的 public repo，例如 `blog`。
+1. 在 GitHub 建立一個新的 public repo，例如 `Aiagent-blog`。
 2. 把這個資料夾的所有檔案上傳到 repo。
-3. 修改 `_config.yml`：`title`、`author`、`url`（改成 `https://<你的帳號>.github.io`）、`baseurl`（repo 名稱，例如 `/blog`）、`portfolio_url`。
+3. 修改 `_config.yml`：`title`、`author`、`url`（改成 `https://<你的帳號>.github.io`）、`baseurl`（repo 名稱，例如 `/Aiagent-blog`）、`portfolio_url`。
 4. repo 的 **Settings → Pages**：Source 選 **Deploy from a branch**，Branch 選 `main`、資料夾 `/ (root)`，按 Save。
-5. 等一兩分鐘，網站會出現在 `https://<你的帳號>.github.io/blog/`。
+5. 等一兩分鐘，網站會出現在 `https://0301kenny.github.io/Aiagent-blog/`。
 
 ## 新增文章
 
@@ -26,4 +26,4 @@ bundle install
 bundle exec jekyll serve
 ```
 
-然後打開 http://localhost:4000/blog/
+然後打開 http://localhost:4000/Aiagent-blog/
