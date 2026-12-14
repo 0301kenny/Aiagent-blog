@@ -8,7 +8,7 @@ timezone: Asia/Taipei
 # 部署網址
 # 若 repo 名稱是 blog，網址就是 https://<帳號>.github.io/blog，baseurl 填 "/blog"
 # 若使用自訂網域或 <帳號>.github.io 這個 repo，baseurl 留空 ""
-url: "https://your-username.github.io"
+url: "https://0301kenny.github.io"
 baseurl: "/blog"
 
 permalink: /posts/:title/
@@ -31,7 +31,7 @@ nav:
     url: /about/
 
 # 作品集網站連結（會顯示在頁尾）
-portfolio_url: "https://your-username.github.io"
+portfolio_url: "https://0301kenny.github.io"
 
 exclude:
   - README.md

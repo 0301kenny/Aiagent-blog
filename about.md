@@ -8,7 +8,7 @@ permalink: /about/
 
 在這裡寫一段自我介紹：你是誰、在做什麼、這個部落格會寫哪些主題。
 
-- 作品集：<https://your-username.github.io>
-- GitHub：<https://github.com/your-username>
+- 作品集：<https://0301kenny.github.io>
+- GitHub：<https://github.com/0301kenny>
 
 </div>
