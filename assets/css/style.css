@@ -84,3 +84,10 @@ header.site nav a:hover,header.site nav a[aria-current]{color:var(--g);backgroun
 footer.site{border-top:1px solid var(--line);background:var(--soft);color:var(--mut);font-size:14px;padding:24px 0}
 footer.site p{margin:0}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* 表格 */
+.body table{width:100%;border-collapse:collapse;margin:18px 0 24px;font-size:15px;line-height:1.6}
+.body th,.body td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:start;vertical-align:top}
+.body th{background:var(--mist);color:var(--g);font-weight:600}
+.body .tw{overflow-x:auto}
+@media(max-width:600px){.body table{font-size:14px}.body th,.body td{padding:7px 6px}}
